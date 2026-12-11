@@ -54,6 +54,8 @@ _Certificates will be listed here as they are added._
 13. Microsoft Certified Azure Cosmos DB AI Developer Associate
 14. Microsoft Applied Skills Get started developing agents in Microsoft Foundry
 15. Microsoft Applied Skills Get started with cloud security and monitoring tasks
+16. Microsoft Applied Skills: Generate reports with AI research agents
+17. Microsoft Applied Skills: Get started with identities and access using Microsoft Entra
 
 ## Misc
 1. Databricks Fundamentals
